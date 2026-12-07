@@ -1,0 +1,97 @@
+[CVE-2018-3760] [http] [high] http://10.10.10.100:3500/assets/file:%2f%2f/etc/passwd
+[CVE-2018-3760] [http] [high] http://10.10.10.100:3500/assets/file:%2f%2f/opt/readme_app/app/assets/images/%252e%252e/%252e%252e/%252e%252e/%252e%252e/%252e%252e/%252e%252e/etc/passwd
+[phpmyadmin-panel] [http] [info] http://10.10.10.100/phpmyadmin/ [paths="/phpmyadmin/"]
+[phpmyadmin-setup] [http] [medium] http://10.10.10.100/phpmyadmin/setup/ [paths="/phpmyadmin/setup/"]
+[waf-detect:apachegeneric] [http] [info] http://10.10.10.100
+[CVE-2023-48795] [javascript] [medium] 10.10.10.100:22 ["Vulnerable to Terrapin"]
+[CVE-2023-48795] [javascript] [medium] 10.10.10.100:22 ["Vulnerable to Terrapin"]
+[ssh-auth-methods] [javascript] [info] 10.10.10.100:22 ["["publickey","password"]"]
+[ssh-auth-methods] [javascript] [info] 10.10.10.100:22 ["["publickey","password"]"]
+[mysql-info] [javascript] [info] 10.10.10.100:3306 ["Version:","Transport: tcp"]
+[mysql-info] [javascript] [info] 10.10.10.100:3306 ["Version:","Transport: tcp"]
+[smb-enum] [javascript] [info] 10.10.10.100:445 ["ForestName:","OSVersion: 6.1.0","NetBIOSComputerName: UBUNTU","NetBIOSDomainName: UBUNTU","DNSComputerNamen: ubuntu","DNSComputerName: ubuntu"]
+[smb-enum] [javascript] [info] 10.10.10.100:445 ["OSVersion: 6.1.0","NetBIOSComputerName: UBUNTU","NetBIOSDomainName: UBUNTU","DNSComputerNamen: ubuntu","DNSComputerName: ubuntu","ForestName:"]
+[smb-os-detect] [javascript] [info] 10.10.10.100:445 ["6.1.0"]
+[smb-os-detect] [javascript] [info] 10.10.10.100:445 ["6.1.0"]
+[smb-v1-supported] [javascript] [info] 10.10.10.100:445
+[smb-v1-supported] [javascript] [info] 10.10.10.100:445
+[smb-version-detect:smb-version] [javascript] [info] 10.10.10.100:445 ["SMB 2.1"]
+[smb-version-detect:smb-version] [javascript] [info] 10.10.10.100:445 ["SMB 2.1"]
+[smb2-capabilities] [javascript] [info] 10.10.10.100:445 ["["DFSSupport","LargeMTU"]"]
+[smb2-capabilities] [javascript] [info] 10.10.10.100:445 ["["DFSSupport","LargeMTU"]"]
+[smb2-server-time] [javascript] [info] 10.10.10.100:445 ["SystemTime: 2026-12-07T17:16:28.000Z ServerStartTime: 2009-04-22T19:24:48.000Z"]
+[smb2-server-time] [javascript] [info] 10.10.10.100:445 ["SystemTime: 2026-12-07T17:16:28.000Z ServerStartTime: 2009-04-22T19:24:48.000Z"]
+[ssh-diffie-hellman-logjam] [javascript] [low] 10.10.10.100:22
+[ssh-diffie-hellman-logjam] [javascript] [low] 10.10.10.100:22
+[ssh-password-auth] [javascript] [info] 10.10.10.100:22
+[ssh-password-auth] [javascript] [info] 10.10.10.100:22
+[ssh-server-enumeration] [javascript] [info] 10.10.10.100:22 ["SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13"]
+[ssh-server-enumeration] [javascript] [info] 10.10.10.100:22 ["SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13"]
+[ssh-sha1-hmac-algo] [javascript] [info] 10.10.10.100:22
+[ssh-sha1-hmac-algo] [javascript] [info] 10.10.10.100:22
+[smb-signing] [javascript] [medium] 10.10.10.100:445
+[smb-signing] [javascript] [medium] 10.10.10.100:445
+[smb-shares] [javascript] [low] 10.10.10.100:445 ["[IPC$ VulnPrinter print$ public]"] [FQDN="10.10.10.100",Host="10.10.10.100",Hostname="10.10.10.100:445",Port="445",password="",username="administrator"]
+[smb-shares] [javascript] [low] 10.10.10.100:445 ["[IPC$ VulnPrinter print$ public]"] [FQDN="10.10.10.100",Host="10.10.10.100",Hostname="10.10.10.100:445",Port="445",password="",username="administrator"]
+[ssh-cbc-mode-ciphers] [javascript] [low] 10.10.10.100:22
+[ssh-cbc-mode-ciphers] [javascript] [low] 10.10.10.100:22
+[ssh-weak-algo-supported] [javascript] [medium] 10.10.10.100:22
+[ssh-weak-algo-supported] [javascript] [medium] 10.10.10.100:22
+[ssh-weak-mac-algo] [javascript] [low] 10.10.10.100:22
+[ssh-weak-mac-algo] [javascript] [low] 10.10.10.100:22
+[ssh-weakkey-exchange-algo] [javascript] [low] 10.10.10.100:22
+[ssh-weakkey-exchange-algo] [javascript] [low] 10.10.10.100:22
+[netbios-udp-detect] [javascript] [info] 10.10.10.100:137 ["NetBIOS Name Service Detected"]
+[netbios-udp-detect] [javascript] [info] 10.10.10.100:137 ["NetBIOS Name Service Detected"]
+[rpc-udp-detect] [javascript] [info] 10.10.10.100:111 ["RPC Portmapper UDP Detected"]
+[rpc-udp-detect] [javascript] [info] 10.10.10.100:111 ["RPC Portmapper UDP Detected"]
+[mDNS-enum] [javascript] [low] 10.10.10.100:5353 ["workstation"]
+[mDNS-enum] [javascript] [low] 10.10.10.100:5353 ["workstation"]
+[zeroconf-detect] [javascript] [info] 10.10.10.100:5353
+[zeroconf-detect] [javascript] [info] 10.10.10.100:5353
+[CVE-2015-3306] [tcp] [critical] 10.10.10.100:21
+[CVE-2019-18217:version] [tcp] [high] 10.10.10.100:21 ["1.3.5"]
+[CVE-2023-51713:version] [tcp] [high] 10.10.10.100:21 ["1.3.5"]
+[CVE-2024-48651:version] [tcp] [high] 10.10.10.100:21 ["1.3.5"]
+[ftp-detect] [tcp] [info] 10.10.10.100:21
+[mysql-detect] [tcp] [info] 10.10.10.100:3306
+[openssh-detect] [tcp] [info] 10.10.10.100:22 ["SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13"]
+[rpcbind-portmapper-detect] [tcp] [info] 10.10.10.100:111
+[robots-txt-endpoint] [http] [info] http://10.10.10.100:3500/robots.txt
+[favicon-detect:jetty-] [http] [info] http://10.10.10.100:8080/favicon.ico ["-629047854"]
+[rails-debug-mode] [http] [medium] http://10.10.10.100:3500/3N9eJL0SJHlXyEddmJ0n9p9Z1cM
+[jetty-showcontexts-enable] [http] [low] http://10.10.10.100:8080
+[dir-listing] [http] [info] http://10.10.10.100
+[apache-detect] [http] [info] http://10.10.10.100 ["Apache/2.4.7 (Ubuntu)"]
+[xss-deprecated-header] [http] [info] http://10.10.10.100:3500 ["1; mode=block"]
+[robots-txt] [http] [info] http://10.10.10.100:3500/robots.txt
+[tech-detect:jetty] [http] [info] http://10.10.10.100:8080
+[options-method] [http] [info] http://10.10.10.100 ["GET,HEAD,POST,OPTIONS"]
+[http-missing-security-headers:content-security-policy] [http] [info] http://10.10.10.100:8080
+[http-missing-security-headers:permissions-policy] [http] [info] http://10.10.10.100:8080
+[http-missing-security-headers:x-frame-options] [http] [info] http://10.10.10.100:8080
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] http://10.10.10.100:8080
+[http-missing-security-headers:referrer-policy] [http] [info] http://10.10.10.100:8080
+[http-missing-security-headers:strict-transport-security] [http] [info] http://10.10.10.100:8080
+[http-missing-security-headers:x-content-type-options] [http] [info] http://10.10.10.100:8080
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] http://10.10.10.100:8080
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] http://10.10.10.100:8080
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] http://10.10.10.100:8080
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] http://10.10.10.100
+[http-missing-security-headers:strict-transport-security] [http] [info] http://10.10.10.100
+[http-missing-security-headers:content-security-policy] [http] [info] http://10.10.10.100
+[http-missing-security-headers:permissions-policy] [http] [info] http://10.10.10.100
+[http-missing-security-headers:x-content-type-options] [http] [info] http://10.10.10.100
+[http-missing-security-headers:referrer-policy] [http] [info] http://10.10.10.100
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] http://10.10.10.100
+[http-missing-security-headers:x-frame-options] [http] [info] http://10.10.10.100
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] http://10.10.10.100
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] http://10.10.10.100
+[http-missing-security-headers:content-security-policy] [http] [info] http://10.10.10.100:3500
+[http-missing-security-headers:permissions-policy] [http] [info] http://10.10.10.100:3500
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] http://10.10.10.100:3500
+[http-missing-security-headers:referrer-policy] [http] [info] http://10.10.10.100:3500
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] http://10.10.10.100:3500
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] http://10.10.10.100:3500
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] http://10.10.10.100:3500
+[http-missing-security-headers:strict-transport-security] [http] [info] http://10.10.10.100:3500
