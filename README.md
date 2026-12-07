@@ -19,3 +19,6 @@ Dokazi (pcap snimke, izvještaji alata) su u evidence/.
 - E02 - skeniranje ranjivosti
 - E03 - exploit ProFTPD (CVE-2015-3306)
 - E04 - eskalacija privilegija (PwnKit, CVE-2021-4034)
+- E05 - UnrealIRCd backdoor (negativan rezultat)
+- E06 - Samba usermap_script (negativan rezultat)
+- E07 - path traversal Rails aplikacije (CVE-2018-3760)
