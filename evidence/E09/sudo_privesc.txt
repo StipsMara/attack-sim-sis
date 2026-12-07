@@ -1,0 +1,18 @@
+vagrant@ubuntu:~$ sudo -l
+Matching Defaults entries for vagrant on ubuntu:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+User vagrant may run the following commands on ubuntu:
+    (ALL : ALL) ALL
+    (ALL : ALL) NOPASSWD: ALL
+
+vagrant@ubuntu:~$ sudo whoami
+root
+vagrant@ubuntu:~$ sudo id
+uid=0(root) gid=0(root) groups=0(root)
+vagrant@ubuntu:~$ sudo cat /etc/shadow | head -5
+root:!:18564:0:99999:7:::
+daemon:*:16176:0:99999:7:::
+bin:*:16176:0:99999:7:::
+sys:*:16176:0:99999:7:::
+sync:*:16176:0:99999:7:::
