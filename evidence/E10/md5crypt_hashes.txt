@@ -1,0 +1,15 @@
+leia_organa:$1$N6DIbGGZ$LpERCRfi8IXlNebhQuYLK/
+luke_skywalker:$1$/7D55Ozb$Y/aKb.UNrDS2w7nZVq.Ll/
+han_solo:$1$6jIF3qTC$7jEXfQsNENuWYeO6cK7m1.
+artoo_detoo:$1$tfvzyRnv$mawnXAR4GgABt8rtn7Dfv.
+c_three_pio:$1$lXx7tKuo$xuM4AxkByTUD78BaJdYdG.
+ben_kenobi:$1$5nfRD/bA$y7ZZD0NimJTbX9FtvhHJX1
+darth_vader:$1$rLuMkR1R$YHumHRxhswnfO7eTUUfHJ.
+anakin_skywalker:$1$jlpeszLc$PW4IPiuLTwiSH5YaTlRaB0
+jarjar_binks:$1$SNokFi0c$F.SvjZQjYRSuoBuobRWMh1
+lando_calrissian:$1$Af1ek3xT$nKc8jkJ30gMQWeW/6.ono0
+boba_fett:$1$TjxlmV4j$k/rG1vb4.pj.z0yFWJ.ZD0
+jabba_hutt:$1$9rpNcs3v$//v2ltj5MYhfUOHYVAzjD/
+greedo:$1$vOU.f3Tj$tsgBZJbBS4JwtchsRUW0a1
+chewbacca:$1$.qt4t8zH$RdKbdafuqc7rYiDXSoQCI.
+kylo_ren:$1$rpvxsssI$hOBC/qL92d0GgmD/uSELx.
