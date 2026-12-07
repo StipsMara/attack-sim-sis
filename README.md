@@ -22,3 +22,8 @@ Dokazi (pcap snimke, izvještaji alata) su u evidence/.
 - E05 - UnrealIRCd backdoor (negativan rezultat)
 - E06 - Samba usermap_script (negativan rezultat)
 - E07 - path traversal Rails aplikacije (CVE-2018-3760)
+- E08 - SSH brute-force (Hydra vs Metasploit)
+- E09 - eskalacija privilegija preko sudo misconfiguracije
+- E10 - password cracking (John the Ripper vs Hashcat)
+- E11 - Apache Continuum RCE (izravan root pristup)
+- E12 - Drupalgeddon2 (negativan rezultat - PHP inkompatibilnost)
