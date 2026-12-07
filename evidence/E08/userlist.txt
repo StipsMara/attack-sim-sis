@@ -1,0 +1,6 @@
+leia_organa
+luke_skywalker
+han_solo
+vagrant
+msfadmin
+root
