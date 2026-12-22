@@ -1,19 +1,9 @@
-# Attack Sim - SiS
-
-Projekt iz kolegija Sigurnost informacijskih sustava, FOI. Izolirani virtualni lab za analizu napadnih tehnika, usporedbu alata i povezivanje ranjivosti u napadne putove.
-
-Tim: 3 studenta, podjela po domenama (mreža/servisi, identitet/AD, OS/endpoint, kontejneri/infrastruktura).
-
-## Lab
-
+# Attack Sim
 - Kali Linux (napadač) - 10.10.10.10
 - Metasploitable3 (meta) - 10.10.10.100
 - Izolirana mreža labnet, bez izlaza prema van prema ciljevima
 
 ## Eksperimenti
-
-Vidi docs/experiments/ za svaki eksperiment (cilj, postupak, ishod, dokazi, ograničenja).
-Dokazi (pcap snimke, izvještaji alata) su u evidence/.
 
 - E01 - skeniranje mreže i servisa
 - E02 - skeniranje ranjivosti
